@@ -4,5 +4,5 @@ This is where you can find our many user stories.
 2. As an active social media user, I want to be able to just post text with a maximum word count of 100 because I prefer writing rather than post pictures. 
 3. As an inexperienced technology user, I want to be able to easily navigate the site through a neat navigation bar because it is faster and easier to figure out. 
 4. As a teenager I want some of my information to be private because it is dangerous to expose public information.
-5. As internet surfer, I want a neat website where everything is easily accessible so I can find the website while surfing the web. 
+5. As a perfectionist, I want the website to look nice and aesthetic so I can roam the website and it looks very nice.    
 6. As a friendly person, I want a home page and my profile page so everyone can see my activity. 
