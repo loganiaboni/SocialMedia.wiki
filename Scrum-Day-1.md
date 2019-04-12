@@ -1,9 +1,14 @@
 # Objectives
 i)Allow the website to post photos
+
 ii)Make a maximum word count
+
 iii)Make the website easy to find and follow
+
 iv)Make private information
+
 v)Make the website homepage aesthetic 
+
 vi)Make the website have multiple pages including a home page and my profile page
 
 # Planning
