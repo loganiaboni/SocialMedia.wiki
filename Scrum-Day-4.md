@@ -13,7 +13,7 @@ Michael continued to improve the website and attempted making the website easier
 
 # Blocking Issues
 
-Time became a problem as we started to realize there was only a week or so left to finish our most difficult user stories.
+Time became a problem as we started to realize there was only a week or so left to finish making the website easy to find and follow and making the website have multiple pages including a home page and my profile page. 
 
 # Planning
 
