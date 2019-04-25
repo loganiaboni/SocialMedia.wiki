@@ -1,7 +1,7 @@
 # Objectives
 i) Allow the website to post photos
 
-ii) Make a maximum word count
+ii) Make it international
 
 iii) Make the website easy to find and follow
 
