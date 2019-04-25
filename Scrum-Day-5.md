@@ -10,7 +10,7 @@ Logan added instructions on the website to follow to make it easier to follow an
 
 # Blocking issues
 
-Time was again an issue. This being the last scrum it was difficult to fully finish 
+Time was again an issue. This being the last scrum it was difficult to fully finish the user stories. 
 
 # Planning
 
