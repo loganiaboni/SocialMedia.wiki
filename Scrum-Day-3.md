@@ -2,9 +2,9 @@
 
 i) Make it international
 
-iii) Make private information
+ii) Make private information
 
-v) Make the website have multiple pages including a home page and my profile page
+iii) Make the website have multiple pages including a home page and my profile page
 
 
 # Review of Progress
