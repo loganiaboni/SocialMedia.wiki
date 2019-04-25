@@ -2,11 +2,14 @@
 
 i) Make private information
 
-ii) Make the website have multiple pages including a home page and my profile page
+ii) Make the website easy to find and follow
+
+iii) Make the website have multiple pages including a home page and my profile page
+
 
 # Review of Progress
 
-
+Michael continued to improve the website and attempted making the website easier to follow. 
 
 # Blocking Issues
 
