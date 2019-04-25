@@ -1,11 +1,20 @@
 # Objectives
 
+i) Make it international
+
+ii) Make the website easy to find and follow
+
+iii) Make private information
+
+v) Make the website have multiple pages including a home page and my profile page
+
 
 # Review of Progress
 
 
 
 # Blocking issues
+Our lack of coding background in web dev continues to restrict us in this project.  
 
 # Planning
 
