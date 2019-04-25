@@ -2,11 +2,9 @@
 
 i) Make it international
 
-ii) Make the website easy to find and follow
+ii) Make private information
 
-iii) Make private information
-
-iv) Make the website have multiple pages including a home page and my profile page
+iii) Make the website have multiple pages including a home page and my profile page
 
 
 
