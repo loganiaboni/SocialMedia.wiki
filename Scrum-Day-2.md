@@ -1,6 +1,6 @@
 # Objectives
 
-i) Make a maximum word count
+i) Make it international
 
 ii) Make the website easy to find and follow
 
