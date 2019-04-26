@@ -17,4 +17,4 @@ Since the last meeting, they added a time frame that shows when the tweet was po
 The main issues for our website the questioning of our programming ability. We have mediocre level user story requests but for us, these concepts are quite hard to program into our website.       
 
 # Planning
-Logan and Michael attempted to implement an animation for the buttons on the website. After a while, we eventually added it adding aesthetic values.
+Logan and Michael attempted to implement animation for the buttons on the website. After a while, we eventually added it adding aesthetic values. We would mess around with colours and names/titles.
