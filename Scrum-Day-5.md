@@ -1,17 +1,11 @@
+# Summary
+
+Goal → add music, customize ‘submit’ button, add more CSS
+Logan - added music to the website to make it a nice experience on the website. 
+Michael - added CSS to ‘submit’ button, continued to add CSS to website
+
 # Objectives
 
-i) Make private information
-
-ii) Make the website have multiple pages including a home page and my profile page
-
-# Review of Progress
-
-Logan added instructions on the website to follow to make it easier to follow and interact with.
-
-# Blocking issues
-
-Time was again an issue. This being the last scrum it was difficult to fully finish the user stories. 
-
-# Planning
-
-In this scrum, Logan added music to the website to make it a nice experience on the website. Michael also helped with the instructions and also worked on the slideshow for the presentation. 
+i) Customize ‘submit’ button
+ii) Add music
+iii) Add functionality to the nav bar
