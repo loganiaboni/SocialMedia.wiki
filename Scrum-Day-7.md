@@ -6,4 +6,8 @@ Logan - Started to work on changing the music. Logan also helped Michael with ad
 Michael - Michael eventually figured out how to make a fully functional nav bar and started to add to the different pages. 
 
 # Objectives
+-As a concerned user, I want to be able to access the creators of the site, so that I can express my suggestions and criticism towards the site.
 
+-As a user, I want the website that has aesthetically pleasing features, so that I can have a better experience on the website.
+
+-As a user, I want a poll on the website, so that the creators have an idea of my experience on the site.
