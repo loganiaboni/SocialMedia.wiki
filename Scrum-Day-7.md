@@ -11,3 +11,5 @@ Michael - Michael eventually figured out how to make a fully functional nav bar 
 -As a user, I want the website that has aesthetically pleasing features, so that I can have a better experience on the website.
 
 -As a user, I want a poll on the website, so that the creators have an idea of my experience on the site.
+
+-As a user, I want to have a ‘my page’ tab, so that I can create a profile
