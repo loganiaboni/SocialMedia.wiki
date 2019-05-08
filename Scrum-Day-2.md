@@ -7,6 +7,8 @@ Logan and Michael - attempted to implement an animation for the buttons on the w
 # Objectives
 
 i) Add CSS to navbar
+
 ii) Customize sign in button
+
 iii) Customize sign out button
 
