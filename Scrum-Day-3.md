@@ -8,6 +8,8 @@ Logan - organized the github pages including the wiki, user stories and burndown
 # Objectives
 
 i) Fix the ‘sign out’ button
+
 ii) Update wiki
+
 iii) Update burndown charts
 
