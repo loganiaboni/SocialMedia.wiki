@@ -1,6 +1,6 @@
 # Summary
 
-Goal → finish nav bar and try to change songs
+Goal → Add multiple songs, add modal, finish 'contact' page
 
 Logan - Logan Started to figure out how to change the music and eventually made a variation of it. 
 Michael - Michael started to make the different pages and finished the homepage, and contact page. He also worked on the CSS of the changing pages. 
