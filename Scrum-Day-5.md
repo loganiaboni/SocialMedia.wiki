@@ -7,5 +7,7 @@ Michael - added CSS to ‘submit’ button, continued to add CSS to website
 # Objectives
 
 i) Customize ‘submit’ button
+
 ii) Add music
+
 iii) Add functionality to the nav bar
