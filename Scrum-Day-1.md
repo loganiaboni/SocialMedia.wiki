@@ -7,6 +7,9 @@ Michael - implemented a nav bar and starting to add CSS to the website, making i
 
 # Objectives
 i) Allow the user to post photos
+
 ii) Make the website accessible to all
+
 iii) Added CSS to make the website more aesthetically pleasing
+
 iv) Added Title
