@@ -1,8 +1,6 @@
 # Summary
 
-Goal →  music and aesthetics
-
-Logan - Logan continued to figure out how to make the music work with the website and aesthetics. Logan also added a logo for the website. 
+Goal → Logan - Logan continued to figure out how to make the music work with the website and aesthetics. Logan also added a logo for the website. 
 
 Michael - Michael missed today's scrum.
 
