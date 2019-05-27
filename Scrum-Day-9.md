@@ -1,3 +1,5 @@
+
+![](https://raw.githubusercontent.com/loganiaboni/SocialMedia/master/IMG_0750%202.PNG)
 # Summary
 
 Goal → Logan - Logan continued to figure out how to make the music work with the website and aesthetics. Logan also added a logo for the website. 
