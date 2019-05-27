@@ -1,4 +1,6 @@
-![](file:///Users/michael.wilson/Desktop/IMG_7231.JPG)# Summary
+![](file:///Users/michael.wilson/Desktop/IMG_7231.JPG)
+
+# Summary
 
 Goal → Logan - Logan tried to get some sort of poll system to work. 
 
