@@ -1,4 +1,4 @@
-https://raw.githubusercontent.com/loganiaboni/SocialMedia/master/IMG_0750%202.PNG
+![](https://raw.githubusercontent.com/loganiaboni/SocialMedia/master/IMG_0750%202.PNG)
 # Summary
 
 Goal → add music, customize ‘submit’ button, add more CSS
