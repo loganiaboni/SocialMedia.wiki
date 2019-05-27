@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/loganiaboni/SocialMedia/master/IMG_7231.JPG)
 # Summary
 
 Goal → Add multiple songs, add modal, finish 'contact' page
