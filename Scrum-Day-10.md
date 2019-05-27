@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/loganiaboni/SocialMedia/master/IMG_4787%202.JPG)
 # Summary
 
 Goal → Logan - Logan continued to work on the music and also the search bar.
